@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:37:43.890Z",
+  "updatedAt": "2026-11-29T22:54:55.204Z",
   "clientId": "edmc",
   "placeId": "ChIJ61-wzpr3cg0RThCwzLo2lZI",
   "place": "Centro de Acupuntura y Medicina Tradicional China Laozi",
@@ -10,6 +10,17 @@
   "sortedBy": "relevance",
   "source": "Google Maps",
   "reviews": [
+    {
+      "author": "Nía Vega",
+      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVQZRUo2jluHWiddjQb8uFS2edC-4W_Zu1hb2iE1MXX7zx6BCs=s128-c0x00000000-cc-rp-mo",
+      "profileUrl": "https://www.google.com/maps/contrib/111469194427007829631/reviews",
+      "reviewUrl": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xoU1ExcGZkWEpCZWkxa1NWRTJSM1ZuZGtSNmQxRRAB!2m1!1s0xd72f79aceb05feb:0x929536baccb0104e",
+      "rating": 5,
+      "publishedAt": "2026-11-26T09:01:03.025979559Z",
+      "relativeTime": "en la última semana",
+      "text": "Una de las mejores experiencias de mi vida, padezco de fibromialgia incapacitante Taryn es la unica capaz de hacerme poder levantarme por mi misma de la cama, sin fatiga, sin migraña, sin molestias digestivas y sin insomnio al dia siguiente de la consulta ( segun el brote ),  también hay que tener una continuidad según como te vea ella que por desgracia yo no puedo tener, o sea, que si con una consulta consigue todo eso si se hace con la continuidad aconsejada no me quiero ni imaginar. El trato, la cercanía, el diagnostico y el cariño humano con el que trabaja es inmejorable. Ha sido tal descubrimiento para mí que se ha convertido en una necesidad hacer uno de sus cursos el proximo año para poder entender mejor la repercusión que tiene las emociones y la manera de vivir con nuestras enfermedades y dolencias físicas. Gracias por tanto! Seguiré yendo todas las veces que pueda ❤️",
+      "language": "es"
+    },
     {
       "author": "Larisa Dorofeeva",
       "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjVe50B7wG2CXsyZNFa7rJii07l_hiCe__CPKCdtyxtEgT_pMllH=s128-c0x00000000-cc-rp-mo",
@@ -52,17 +63,6 @@
       "publishedAt": "2026-04-08T16:00:51.198145583Z",
       "relativeTime": "Hace 7 meses",
       "text": "Quería compartir mi experiencia porque la verdad es que me ha sorprendido muchísimo. Fui a este centro de acupuntura en un principio por un tic que tenía en el ojo que no se me iba, tras un año y varios análisis aunque los médicos no sabían exactamente a qué se debía. Además, llevo toda la vida sufriendo dolores de regla muy fuertes.\n\nCon una sola sesión ya he notado grandes cambios, es más el tic ha desaparecido!!! Me ha dejado alucinada. Los dolores de regla me han bajado muchísimo. Ya tengo cita para volver porque realmente merece la pena.\n\nSe nota que es una profesional que sabe lo que hace, tiene mucho conocimiento y además es súper amable y servicial, te hace sentir muy cómoda desde el primer momento.\n\nLa recomiendo un montón!!",
-      "language": "es"
-    },
-    {
-      "author": "Pilar Urendes",
-      "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjUnI7hQbeBxmVm6eIMJvOuL7pNLatFAykzn17WjV0gKtjab2ZU=s128-c0x00000000-cc-rp-mo",
-      "profileUrl": "https://www.google.com/maps/contrib/105391429888262300215/reviews",
-      "reviewUrl": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2pObE4wSnFkMnRYVVZscWNIVkNRalUwY2xkRVVGRRAB!2m1!1s0xd72f79aceb05feb:0x929536baccb0104e",
-      "rating": 5,
-      "publishedAt": "2026-04-24T19:33:15.687137163Z",
-      "relativeTime": "Hace 7 meses",
-      "text": "Ha sido muy sorprendente la verdad no me esperaba unos resultados tan rápidos, vine con mucho dolor articulares mucho dolor de cuerpo he estado meses así  sobre todo por las tardes no podía hacer nada por los dolores y que me ha limitado mucho . también me sentía muy estancada mentalmente. He tenido 5 cesiones con ella y desde la primer tratamiento ya sentí efecto más ligera menos pesada , me dijo que tenia mucha humedad y que tenia que dejar los cereales y la verdad que ha sido un muy buen consejo pues me siento menos inflamada . En las 5 cesiones he dejado de tener dolor y me siento con más claridad mental . Muchas gracias Taryn",
       "language": "es"
     }
   ]
