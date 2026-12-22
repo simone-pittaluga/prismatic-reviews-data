@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:56:39.574Z",
+  "updatedAt": "2026-12-22T11:50:58.848Z",
   "clientId": "centro-alas",
   "placeId": "ChIJFd-ioPSJcQ0R9EDdpz0RJWQ",
   "place": "Centro Alas – Centro de Psicología de Mª Noel Bleuer",
@@ -11,17 +11,6 @@
   "source": "Google Maps",
   "reviews": [
     {
-      "author": "SOFÍA ELENA VÁZQUEZ CORTIZO",
-      "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocLvnfDY4qaaxgFhXBAqcMunLpljx2nJepjMvVR9pECOa1mFZwE=s128-c0x00000000-cc-rp-mo",
-      "profileUrl": "https://www.google.com/maps/contrib/109275521425110463177/reviews",
-      "reviewUrl": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwYU5IUXpUamRVVTNFemNHbEhjazAxVnpOSGMxRRAB!2m1!1s0xd7189f4a0a2df15:0x6425113da7dd40f4",
-      "rating": 5,
-      "publishedAt": "2026-07-02T12:09:45.801907418Z",
-      "relativeTime": "Hace 5 meses",
-      "text": "Excelente atención!! Desde el primer día me sentí muy cómoda y escuchada. Es una profesional muy amable, empática y respetuosa, que genera un espacio de confianza donde realmente uno se siente acompañado. Muy recomendable.",
-      "language": "es"
-    },
-    {
       "author": "Mariángeles Aguirre",
       "profilePhoto": "https://lh3.googleusercontent.com/a-/ALV-UjXOlKUrFkTpVuMLYvzAT_hfbPqtWEyrqyUkgv52sIrwmvtwNdgz=s128-c0x00000000-cc-rp-mo",
       "profileUrl": "https://www.google.com/maps/contrib/105404813478881641621/reviews",
@@ -30,6 +19,17 @@
       "publishedAt": "2026-07-02T15:38:52.462820847Z",
       "relativeTime": "Hace 5 meses",
       "text": "Me atendi con Noel, excelente profesional, absolutamente recomendable, me ayudó a comprender la importancia de la aceptación, entre otras cosas, en sus sesiones sentí mucha contención. Totalmente agradecida 🙂",
+      "language": "es"
+    },
+    {
+      "author": "SOFÍA ELENA VÁZQUEZ CORTIZO",
+      "profilePhoto": "https://lh3.googleusercontent.com/a/ACg8ocLvnfDY4qaaxgFhXBAqcMunLpljx2nJepjMvVR9pECOa1mFZwE=s128-c0x00000000-cc-rp-mo",
+      "profileUrl": "https://www.google.com/maps/contrib/109275521425110463177/reviews",
+      "reviewUrl": "https://www.google.com/maps/reviews/data=!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2xwYU5IUXpUamRVVTNFemNHbEhjazAxVnpOSGMxRRAB!2m1!1s0xd7189f4a0a2df15:0x6425113da7dd40f4",
+      "rating": 5,
+      "publishedAt": "2026-07-02T12:09:45.801907418Z",
+      "relativeTime": "Hace 5 meses",
+      "text": "Excelente atención!! Desde el primer día me sentí muy cómoda y escuchada. Es una profesional muy amable, empática y respetuosa, que genera un espacio de confianza donde realmente uno se siente acompañado. Muy recomendable.",
       "language": "es"
     },
     {
